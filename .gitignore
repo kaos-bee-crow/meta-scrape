@@ -1,0 +1,10 @@
+# local ignores - kaos-bee-crow
+node_modules/
+dist/
+.DS_Store
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
+coverage/
+.direnv/
