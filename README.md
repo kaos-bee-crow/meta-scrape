@@ -1,0 +1,1 @@
+Scans decompressed HTML log content, skips lines beginning with #, and prints discovered meta tags as key=value pairs.
